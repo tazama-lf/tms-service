@@ -19,5 +19,5 @@ permissions:
 
 jobs:
   node-ci:
-    uses: tazama-lf/workflows/.github/workflows/node-ci.yml@dev
+    uses: tazama-lf/workflows/.github/workflows/node-ci.yml@ci/node-24
     secrets: inherit
